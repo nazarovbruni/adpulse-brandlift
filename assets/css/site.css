@@ -171,3 +171,16 @@ a.card:hover{outline:2px solid var(--ink)}
 .page-head.wrap{max-width:var(--wrap)}
 .page-head.wrap>*{max-width:900px}
 .az a{padding:0 14px}
+
+/* Первый экран целиком помещается в окно */
+.hero-in{min-height:calc(100vh - 77px);min-height:calc(100svh - 77px);padding-top:clamp(20px,4vh,56px);padding-bottom:clamp(20px,4vh,56px);justify-content:center}
+.hero h1{font-size:clamp(34px,min(5.2vw,7.4vh),68px);max-width:820px;margin-bottom:.35em}
+.hero .lead-text{font-size:clamp(17px,2.3vh,21px);max-width:600px;margin-bottom:clamp(14px,3vh,28px)}
+.hero .badges{margin-bottom:clamp(10px,2.4vh,22px)}
+.hero-row{display:flex;flex-wrap:wrap;gap:12px;align-items:stretch;max-width:900px}
+.hero-row .card{flex:1 1 230px;padding:16px 20px;gap:2px;background:rgba(255,255,255,.96)}
+.hero-row .card.peach{background:#FFE7DA}
+.hero-row .card b{font-size:19px}
+.hero-row .card .kicker{margin:0;font-size:14px}
+.hero-row .btn{align-self:center;flex:0 0 auto}
+@media (max-width:600px){.hero-in{min-height:0}.hero-row .btn{width:100%}}
