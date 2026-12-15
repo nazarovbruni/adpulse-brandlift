@@ -112,8 +112,8 @@ a.card:hover{outline:2px solid var(--ink)}
 .two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(380px,100%),1fr));gap:28px;align-items:start}
 
 /* Главный экран с подложкой */
-.hero{position:relative;color:#fff;background:#1D1D1B url("../img/hero.jpg") center/cover no-repeat}
-.hero::before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(17,17,17,.88) 0%,rgba(17,17,17,.72) 45%,rgba(17,17,17,.25) 100%)}
+.hero{position:relative;color:#fff;background:#1D1D1B url("../img/hero.jpg") 70% center/cover no-repeat}
+.hero::before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(17,17,17,.86) 0%,rgba(17,17,17,.6) 45%,rgba(17,17,17,.1) 100%)}
 .hero-in{position:relative;padding:72px 20px 64px;min-height:min(78vh,720px);display:flex;flex-direction:column;justify-content:center}
 .hero h1{max-width:760px;font-size:clamp(38px,6vw,68px)}
 .hero .lead-text{color:#F0F0EC;max-width:640px}
