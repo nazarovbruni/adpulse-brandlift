@@ -22,13 +22,13 @@ lead: getads создаёт рекламные технологии с 2015 го
 
 ## Другие продукты getads
 
-| Продукт | Что делает |
-|---|---|
-| [network](https://getads.ru/network/) | Запуск видео- и баннерной рекламы |
-| [getpromo](https://getads.ru/promo/) | Посадочные страницы под спецпроекты |
-| [erid](https://getads.ru/erid/) | Наложение токена или QR-кода на видеоролик |
-| [verify](https://getads.ru/verify/) | Криптографическая верификация CTV |
-| [sound control](https://getads.ru/sound-control/) | Регулировка громкости рекламы |
+<div class="cards wide">
+  <a class="card" href="https://getads.ru/network/"><span class="kicker">getads</span><b>network</b><span>Запуск видео- и баннерной рекламы</span></a>
+  <a class="card" href="https://getads.ru/promo/"><span class="kicker">getads</span><b>getpromo</b><span>Посадочные страницы под спецпроекты</span></a>
+  <a class="card" href="https://getads.ru/erid/"><span class="kicker">getads</span><b>erid</b><span>Наложение токена или QR-кода на видеоролик</span></a>
+  <a class="card" href="https://getads.ru/verify/"><span class="kicker">getads</span><b>verify</b><span>Криптографическая верификация CTV</span></a>
+  <a class="card" href="https://getads.ru/sound-control/"><span class="kicker">getads</span><b>sound control</b><span>Регулировка громкости рекламы</span></a>
+</div>
 
 ## Реквизиты и контакты
 

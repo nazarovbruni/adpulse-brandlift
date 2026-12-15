@@ -203,3 +203,60 @@ a.card:hover{outline:2px solid var(--ink)}
 .vs-them .vs-ico{background:#E4E2DC;color:#6B6964}
 .vs-us .vs-ico{background:var(--orange);color:#111}
 .vs-us div{font-weight:600}
+
+/* Чек-лист */
+.checks{list-style:none;padding:0;margin:0 0 1.4em;display:grid;gap:10px}
+.checks li{position:relative;padding:14px 18px 14px 56px;background:var(--soft);border-radius:14px;margin:0;font-weight:500}
+.checks li::before{content:"✓";position:absolute;left:16px;top:50%;transform:translateY(-50%);width:28px;height:28px;border-radius:50%;background:var(--orange);color:#111;font-weight:800;display:flex;align-items:center;justify-content:center;font-size:15px}
+
+/* Факторы цены */
+.wrap.prose>.factors,.wrap.prose>.ba,.wrap.prose>.metrics,.wrap.prose>.trio,.wrap.prose>.checks{max-width:1000px}
+.factors{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(220px,100%),1fr));gap:14px;margin:0 0 1.6em}
+.factor{background:#fff;border:1px solid var(--line);border-radius:20px;padding:22px}
+.factor b{display:block;font-size:20px;margin:14px 0 6px}
+.factor p{margin:0;color:var(--muted);font-size:16px;line-height:1.5}
+.factor-ico{display:inline-flex;width:48px;height:48px;border-radius:14px;background:var(--peach);align-items:center;justify-content:center}
+.factor-ico svg{width:26px;height:26px;fill:none;stroke:var(--orange-dark);stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+
+/* Было → стало */
+.ba{display:grid;gap:12px;margin:0 0 1.6em}
+.ba-row{display:grid;grid-template-columns:1fr auto 1fr;gap:14px;align-items:stretch}
+.ba-row p{margin:0;border-radius:16px;padding:16px 18px;line-height:1.45}
+.ba-old{background:var(--soft);color:var(--muted)}
+.ba-new{background:var(--dark);color:#fff;font-weight:600}
+.ba small{display:block;font-size:13px;font-weight:700;margin-bottom:4px;opacity:.8}
+.ba-new small{color:#FFB48A;opacity:1}
+.ba-arrow{align-self:center;font-size:26px;font-weight:800;color:var(--orange)}
+@media (max-width:640px){.ba-row{grid-template-columns:1fr}.ba-arrow{transform:rotate(90deg);justify-self:center;line-height:1}}
+
+/* Метрики */
+.metrics{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(260px,100%),1fr));gap:14px;margin:0 0 1.4em}
+.metric{display:flex;flex-direction:column;gap:4px;padding:20px 22px;border-radius:20px;background:var(--soft);color:var(--ink);text-decoration:none;border-left:5px solid var(--orange)}
+.metric:hover{outline:2px solid var(--ink)}
+.metric small{font-size:14px;font-weight:700;color:var(--orange-dark)}
+.metric b{font-size:20px;line-height:1.25}
+.metric span{color:var(--muted);font-size:16px;font-style:italic}
+
+/* Три метода */
+.trio{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(250px,100%),1fr));gap:14px;margin:0 0 1.6em}
+.trio-card{border:1px solid var(--line);border-radius:20px;padding:22px}
+.trio-card>b{display:block;font-size:22px;margin-bottom:10px}
+.trio-card.hl{background:var(--dark);color:#fff;border-color:var(--dark)}
+.trio-card.hl>b{color:var(--orange)}
+.trio dl{margin:0}
+.trio dt{font-size:13px;font-weight:700;color:var(--muted);margin-top:12px}
+.trio-card.hl dt{color:#FFB48A}
+.trio dd{margin:2px 0 0;font-size:16px;line-height:1.45}
+
+/* Таблицы с цифрами в статьях */
+.prose table{display:block;overflow-x:auto;border:1px solid var(--line);border-radius:16px;border-collapse:separate;border-spacing:0;width:max-content;max-width:100%}
+.prose th,.prose td{border:0;border-bottom:1px solid var(--line);padding:12px 16px;white-space:nowrap}
+.prose tr:last-child td{border-bottom:0}
+.prose th{background:var(--dark);color:#fff;font-weight:700}
+.prose tbody tr:nth-child(even) td{background:var(--soft)}
+.prose td:not(:first-child),.prose th:not(:first-child){text-align:right}
+@media (max-width:600px){
+  .factor{display:grid;grid-template-columns:48px 1fr;column-gap:14px;padding:18px}
+  .factor-ico{grid-row:span 2}
+  .factor b{margin:2px 0 4px}
+}
