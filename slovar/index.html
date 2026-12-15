@@ -10,6 +10,10 @@ lead: Простые определения терминов Brand Lift, исс�
 ---
 {%- assign terms = site.pages | where: "layout", "term" | sort: "title" -%}
 {%- assign groups = "Метрики,Методология,Медиа,Экосистема" | split: "," -%}
+<section class="terms-box">
+  <h2>Основные термины</h2>
+  <p class="chips">{% assign top = "brand-lift,ad-recall,brand-awareness,purchase-intent,kontrolnaya-gruppa,olv,ctv,search-lift" | split: "," %}{% for t in top %}{% assign tp = site.pages | where: "slug", t | first %}{% if tp %}<a class="chip" href="{{ tp.url | relative_url }}">{{ tp.title }}</a>{% endif %}{% endfor %}</p>
+</section>
 <p class="az">{% for g in groups %}<a href="#{{ forloop.index }}">{{ g }}</a>{% endfor %}</p>
 {%- for g in groups %}
 <h2 id="{{ forloop.index }}">{{ g }}</h2>
