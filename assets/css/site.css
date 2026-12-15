@@ -184,3 +184,22 @@ a.card:hover{outline:2px solid var(--ink)}
 .hero-row .card .kicker{margin:0;font-size:14px}
 .hero-row .btn{align-self:center;flex:0 0 auto}
 @media (max-width:600px){.hero-in{min-height:0}.hero-row .btn{width:100%}}
+
+/* Сравнение «площадка против adpulse» */
+.vs{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(340px,100%),1fr));gap:16px;margin:8px 0 30px;max-width:1000px}
+.vs-card{border-radius:24px;padding:26px 28px}
+.vs-them{background:var(--soft);color:var(--muted)}
+.vs-us{background:var(--dark);color:#fff;box-shadow:0 14px 40px rgba(255,89,0,.18)}
+.vs-tag{font-weight:800;font-size:19px;margin:0 0 14px}
+.vs-them .vs-tag{color:var(--ink)}
+.vs-us .vs-tag b{color:var(--orange)}
+.vs ul{list-style:none;margin:0;padding:0}
+.vs li{display:flex;gap:14px;align-items:flex-start;padding:14px 0;border-top:1px solid rgba(0,0,0,.08);line-height:1.4}
+.vs-us li{border-top-color:rgba(255,255,255,.14)}
+.vs li:first-child{border-top:0;padding-top:4px}
+.vs small{display:block;font-size:14px;font-weight:700;letter-spacing:.01em;margin-bottom:2px;opacity:.75}
+.vs-us small{color:#FFB48A;opacity:1}
+.vs-ico{flex:none;width:30px;height:30px;border-radius:50%;display:inline-flex;align-items:center;justify-content:center;font-weight:800;font-size:15px}
+.vs-them .vs-ico{background:#E4E2DC;color:#6B6964}
+.vs-us .vs-ico{background:var(--orange);color:#111}
+.vs-us div{font-weight:600}

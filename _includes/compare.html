@@ -1,0 +1,18 @@
+<div class="vs">
+  <div class="vs-card vs-them">
+    <p class="vs-tag">Brand Lift в кабинете площадки</p>
+    <ul>
+    {%- for r in site.data.compare %}
+      <li><span class="vs-ico" aria-hidden="true">✕</span><div><small>{{ r.label }}</small>{{ r.them }}</div></li>
+    {%- endfor %}
+    </ul>
+  </div>
+  <div class="vs-card vs-us">
+    <p class="vs-tag">Сквозной Brand Lift в <b>adpulse</b></p>
+    <ul>
+    {%- for r in site.data.compare %}
+      <li><span class="vs-ico" aria-hidden="true">✓</span><div><small>{{ r.label }}</small>{{ r.us }}</div></li>
+    {%- endfor %}
+    </ul>
+  </div>
+</div>
