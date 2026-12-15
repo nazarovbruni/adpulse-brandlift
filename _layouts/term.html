@@ -1,0 +1,32 @@
+---
+layout: default
+---
+{% include breadcrumbs.html %}
+<article class="wrap article term">
+  <header class="page-head">
+    <p class="kicker"><a href="{{ '/slovar/' | relative_url }}">Словарь</a> · {{ page.group }}</p>
+    <h1>{{ page.title }}</h1>
+    {% if page.also %}<p class="meta">Также: {{ page.also }}</p>{% endif %}
+  </header>
+  <aside class="summary" aria-label="Определение">
+    <h2>Определение</h2>
+    <p>{{ page.short }}</p>
+  </aside>
+  <div class="prose">
+{{ content }}
+  </div>
+  {%- if page.related %}
+  <section class="terms-box">
+    <h2>Связанные термины</h2>
+    <p class="chips">{% for t in page.related %}{% assign tp = site.pages | where: "slug", t | first %}{% if tp %}<a class="chip" href="{{ tp.url | relative_url }}">{{ tp.title }}</a>{% endif %}{% endfor %}</p>
+  </section>
+  {%- endif %}
+  <aside class="cta-box">
+    <h2>Измерьте это на своей кампании</h2>
+    <p>adpulse считает бренд-метрики по всему видеофлайту и собирает отчёт через 10 секунд после сбора анкет.</p>
+    <a class="btn" href="#zayavka">Обсудить проект</a>
+  </aside>
+</article>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"DefinedTerm","name":{{ page.title | jsonify }},"description":{{ page.short | jsonify }},"url":"{{ page.url | absolute_url }}","inDefinedTermSet":{"@type":"DefinedTermSet","name":"Словарь терминов Brand Lift и видеорекламы","url":"{{ '/slovar/' | absolute_url }}"}}
+</script>

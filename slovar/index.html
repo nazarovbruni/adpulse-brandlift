@@ -1,0 +1,21 @@
+---
+layout: page
+section: slovar
+title: Словарь терминов Brand Lift и видеорекламы
+crumb: Словарь терминов
+kicker: Знания
+h1: Словарь терминов Brand Lift и видеорекламы
+description: Словарь терминов Brand Lift, медийной и видеорекламы — Ad Recall, Brand Awareness, контрольная группа, уровень доверия, OLV, CTV, Search Lift и другие. Простые определения с примерами.
+lead: Простые определения терминов Brand Lift, исследований и видеорекламы — с примерами и связями между понятиями.
+---
+{%- assign terms = site.pages | where: "layout", "term" | sort: "title" -%}
+{%- assign groups = "Метрики,Методология,Медиа,Экосистема" | split: "," -%}
+<p class="az">{% for g in groups %}<a href="#{{ forloop.index }}">{{ g }}</a>{% endfor %}</p>
+{%- for g in groups %}
+<h2 id="{{ forloop.index }}">{{ g }}</h2>
+<ul class="term-list">
+  {%- for t in terms %}{% if t.group == g %}
+  <li><a href="{{ t.url | relative_url }}">{{ t.title }}</a><span>{{ t.short | truncate: 110 }}</span></li>
+  {%- endif %}{% endfor %}
+</ul>
+{%- endfor %}

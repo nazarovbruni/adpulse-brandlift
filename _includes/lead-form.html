@@ -1,0 +1,25 @@
+<section class="lead" id="zayavka">
+  <div class="wrap lead-in">
+    <div>
+      <h2>Обсудим ваш замер</h2>
+      <p>Расскажите о кампании: где идёт реклама, какие бренд-метрики важны и когда нужен результат. Ответим в рабочее время и предложим дизайн исследования.</p>
+      <ul class="contacts">
+        <li>Телефон: <a href="tel:{{ site.company.phone_link }}">{{ site.company.phone }}</a></li>
+        <li>Почта: <a href="mailto:{{ site.company.email }}">{{ site.company.email }}</a></li>
+        <li>Telegram: <a href="{{ site.company.telegram }}">@getads_direct</a></li>
+      </ul>
+    </div>
+    <form class="form" data-lead>
+      <label>Имя<input name="name" required autocomplete="name"></label>
+      <label>Телефон или Telegram<input name="contact" required></label>
+      <fieldset><legend>Вы</legend>
+        <label class="radio"><input type="radio" name="who" value="Медиа или агентство" checked> Медиа или агентство</label>
+        <label class="radio"><input type="radio" name="who" value="Рекламодатель"> Рекламодатель</label>
+      </fieldset>
+      <label>Задача (необязательно)<textarea name="task" rows="3"></textarea></label>
+      <label class="check"><input type="checkbox" required> Согласен на <a href="{{ site.company.policy }}">обработку персональных данных</a></label>
+      <button class="btn" type="submit">Отправить</button>
+      <p class="form-note" hidden>Откроется письмо на {{ site.company.email }} с вашими данными — нажмите «Отправить» в почте. Или напишите нам в <a href="{{ site.company.telegram }}">Telegram</a>.</p>
+    </form>
+  </div>
+</section>

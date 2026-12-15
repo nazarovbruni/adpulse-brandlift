@@ -1,0 +1,41 @@
+# Настройки сайта adpulse Brand Lift
+# Когда купите домен: baseurl поставить "", url — адрес домена, noindex — false,
+# и добавить в корень файл CNAME с именем домена.
+
+title: adpulse Brand Lift
+description: Brand Lift для онлайн-видео и Smart TV. Замер всего видеофлайта у разных селлеров по одной методологии, отчёт через 10 секунд после сбора анкет.
+lang: ru
+url: "https://nazarovbruni.github.io"
+baseurl: "/adpulse-brandlift"
+
+# Пока сайт на github.io — закрыт от поисковиков (чтобы не было дублей после переезда на домен)
+noindex: true
+
+company:
+  name: АО «ГЕТЭДС»
+  inn: "9731147527"
+  address: г. Москва, территория Инновационного центра «Сколково», Большой бульвар, д. 42, стр. 1
+  phone: "+7 (495) 120-30-29"
+  phone_link: "+74951203029"
+  email: hello@getads.ru
+  telegram: https://t.me/getads_direct
+  policy: https://getads.ru/files/personal_data_processing_policy.pdf
+  site: https://getads.ru
+
+markdown: kramdown
+kramdown:
+  input: GFM
+  auto_ids: true
+
+plugins:
+  - jekyll-sitemap
+
+defaults:
+  - scope: { path: "slovar" }
+    values: { layout: term, section: slovar }
+  - scope: { path: "stati" }
+    values: { layout: article, section: stati }
+
+exclude:
+  - README.md
+  - tools

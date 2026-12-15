@@ -1,0 +1,12 @@
+---
+layout: null
+sitemap: false
+---
+{% if site.noindex %}# Сайт на тестовом адресе — закрыт от индексации до переезда на домен
+User-agent: *
+Disallow: /
+{% else %}User-agent: *
+Allow: /
+
+Sitemap: {{ "/sitemap.xml" | absolute_url }}
+{% endif %}

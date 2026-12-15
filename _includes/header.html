@@ -1,0 +1,32 @@
+<a class="skip" href="#main">Перейти к содержимому</a>
+<header class="top">
+  <div class="wrap top-in">
+    <a class="logo" href="{{ '/' | relative_url }}" aria-label="adpulse — на главную">
+      <svg width="40" height="40" viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="10" fill="#FF5900"/><path d="M6 21h7l3-8 5 15 4-11 2 4h7" fill="none" stroke="#fff" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      <span><b>adpulse</b><small>by getads</small></span>
+    </a>
+    <input type="checkbox" id="nav-toggle" class="nav-toggle" aria-label="Открыть меню">
+    <label for="nav-toggle" class="burger" aria-hidden="true"><span></span><span></span><span></span></label>
+    <nav class="nav" aria-label="Главное меню">
+      <ul>
+      {%- for m in site.data.menu %}
+        {%- if m.items %}
+        <li class="has-sub">
+          <details>
+            <summary>{{ m.title }}</summary>
+            <ul class="sub">
+            {%- for i in m.items %}
+              <li><a href="{{ i.url | relative_url }}"{% if page.url == i.url %} aria-current="page"{% endif %}><b>{{ i.title }}</b><span>{{ i.note }}</span></a></li>
+            {%- endfor %}
+            </ul>
+          </details>
+        </li>
+        {%- else %}
+        <li><a href="{{ m.url | relative_url }}"{% if page.url == m.url %} aria-current="page"{% endif %}>{{ m.title }}</a></li>
+        {%- endif %}
+      {%- endfor %}
+      </ul>
+      <a class="btn" href="#zayavka">Обсудить проект</a>
+    </nav>
+  </div>
+</header>

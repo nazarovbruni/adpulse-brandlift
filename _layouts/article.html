@@ -1,0 +1,59 @@
+---
+layout: default
+---
+{%- assign words = content | number_of_words -%}
+{%- assign minutes = words | divided_by: 180 | plus: 1 -%}
+{% include breadcrumbs.html %}
+<article class="wrap article">
+  <header class="page-head">
+    <p class="kicker"><a href="{{ '/stati/' | relative_url }}#{{ page.category_slug }}">{{ page.category }}</a></p>
+    <h1>{{ page.title }}</h1>
+    <p class="meta">{{ page.author | default: "Редакция adpulse" }} · опубликовано {{ page.date | date: "%d.%m.%Y" }}{% if page.updated %} · обновлено {{ page.updated | date: "%d.%m.%Y" }}{% endif %} · {{ minutes }} мин чтения</p>
+  </header>
+  {%- if page.draft %}
+  <p class="draft-note"><b>Черновик.</b> Ниже план статьи — текст готовится.</p>
+  {%- endif %}
+  {%- if page.summary %}
+  <aside class="summary" aria-label="Кратко">
+    <h2>Кратко</h2>
+    <ul>{% for s in page.summary %}<li>{{ s }}</li>{% endfor %}</ul>
+  </aside>
+  {%- endif %}
+  <nav class="toc" aria-label="Содержание" hidden><h2>Содержание</h2><ol></ol></nav>
+  <div class="prose" data-toc-source>
+{{ content }}
+  </div>
+  {%- if page.faq %}
+  <section class="faq">
+    <h2>Вопросы и ответы</h2>
+    {%- for q in page.faq %}
+    <details><summary>{{ q.q }}</summary><p>{{ q.a }}</p></details>
+    {%- endfor %}
+  </section>
+  {%- endif %}
+  {%- if page.terms %}
+  <section class="terms-box">
+    <h2>Термины из статьи</h2>
+    <p class="chips">{% for t in page.terms %}{% assign tp = site.pages | where: "slug", t | first %}{% if tp %}<a class="chip" href="{{ tp.url | relative_url }}">{{ tp.title }}</a>{% endif %}{% endfor %}</p>
+  </section>
+  {%- endif %}
+  <aside class="cta-box">
+    <h2>{{ page.cta_title | default: "Измерьте свою кампанию" }}</h2>
+    <p>{{ page.cta_text | default: "Покажем, как видеореклама меняет знание и отношение к бренду — по всему флайту, у любых селлеров." }}</p>
+    <a class="btn" href="#zayavka">Обсудить проект</a>
+  </aside>
+  {%- assign others = site.pages | where: "layout", "article" | where: "category", page.category %}
+  <section class="related">
+    <h2>Похожие статьи</h2>
+    <div class="cards">
+    {%- assign n = 0 %}
+    {%- for a in others %}{% if a.url != page.url and n < 3 %}{% assign n = n | plus: 1 %}
+      <a class="card" href="{{ a.url | relative_url }}"><span class="kicker">{{ a.category }}</span><b>{{ a.title }}</b><span>{{ a.description }}</span></a>
+    {%- endif %}{% endfor %}
+    {%- if n == 0 %}<a class="card" href="{{ '/stati/' | relative_url }}"><b>Все статьи</b><span>Гайды, методология и разборы</span></a>{% endif %}
+    </div>
+  </section>
+</article>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Article","headline":{{ page.title | jsonify }},"description":{{ page.description | jsonify }},"datePublished":"{{ page.date | date_to_xmlschema }}","dateModified":"{{ page.updated | default: page.date | date_to_xmlschema }}","author":{"@type":"Organization","name":{{ page.author | default: "Редакция adpulse" | jsonify }}},"publisher":{"@type":"Organization","name":"getads"},"inLanguage":"ru","mainEntityOfPage":"{{ page.url | absolute_url }}"}
+</script>

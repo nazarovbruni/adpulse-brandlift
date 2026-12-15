@@ -1,0 +1,6 @@
+# Разделы для хлебных крошек
+resheniya: { title: Решения, url: /resheniya/media/ }
+kak-rabotaet: { title: Как это работает, url: /kak-rabotaet/metodologiya/ }
+stati: { title: Статьи, url: /stati/ }
+slovar: { title: Словарь терминов, url: /slovar/ }
+kejsy: { title: Кейсы, url: /kejsy/ }

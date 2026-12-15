@@ -1,0 +1,22 @@
+---
+layout: page
+section: stati
+title: Статьи о Brand Lift и эффективности рекламы
+crumb: Статьи
+kicker: Знания
+h1: Статьи о Brand Lift и эффективности медийной рекламы
+description: Гайды, методология и разборы о Brand Lift исследованиях, видеорекламе и Smart TV — как измерить эффект медийной рекламы на бренд.
+lead: Гайды, методология и разборы — как измерить, что видеореклама делает для бренда.
+---
+{%- assign arts = site.pages | where: "layout", "article" | sort: "date" | reverse -%}
+{%- assign cats = "Основы,Методология,Метрики,Гайды,Видео и Smart TV,Сравнения" | split: "," -%}
+{%- assign slugs = "osnovy,metodologiya,metriki,gajdy,video,sravneniya" | split: "," -%}
+<p class="az">{% for c in cats %}<a href="#{{ slugs[forloop.index0] }}">{{ c }}</a>{% endfor %}</p>
+{%- for c in cats %}
+<h2 id="{{ slugs[forloop.index0] }}">{{ c }}</h2>
+<div class="cards wide">
+  {%- for a in arts %}{% if a.category == c %}
+  <a class="card" href="{{ a.url | relative_url }}"><span class="kicker">{{ a.category }}{% if a.draft %} · готовится{% endif %}</span><b>{{ a.title }}</b><span>{{ a.description }}</span></a>
+  {%- endif %}{% endfor %}
+</div>
+{%- endfor %}

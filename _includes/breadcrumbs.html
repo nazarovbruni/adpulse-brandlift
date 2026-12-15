@@ -1,0 +1,6 @@
+{%- assign sec = site.data.sections[page.section] -%}
+<nav class="crumbs wrap" aria-label="Хлебные крошки">
+  <a href="{{ '/' | relative_url }}">Главная</a>
+  {%- if sec and sec.url != page.url %} <span aria-hidden="true">›</span> <a href="{{ sec.url | relative_url }}">{{ sec.title }}</a>{% endif %}
+  <span aria-hidden="true">›</span> <span aria-current="page">{{ page.crumb | default: page.title }}</span>
+</nav>

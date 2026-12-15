@@ -1,0 +1,33 @@
+<footer class="foot">
+  <div class="wrap foot-in">
+    <div class="foot-brand">
+      <p><b>adpulse</b> — платформа Brand Lift исследований от getads.</p>
+      <p>{{ site.company.name }}, ИНН {{ site.company.inn }}<br>{{ site.company.address }}</p>
+      <p><a href="tel:{{ site.company.phone_link }}">{{ site.company.phone }}</a> · <a href="mailto:{{ site.company.email }}">{{ site.company.email }}</a></p>
+      <p><a href="{{ site.company.policy }}">Политика обработки персональных данных</a></p>
+    </div>
+    {%- for m in site.data.menu %}{% if m.items %}
+    <div>
+      <h3>{{ m.title }}</h3>
+      <ul>{% for i in m.items %}<li><a href="{{ i.url | relative_url }}">{{ i.title }}</a></li>{% endfor %}</ul>
+    </div>
+    {%- endif %}{% endfor %}
+    <div>
+      <h3>Термины</h3>
+      <ul>
+        <li><a href="{{ '/slovar/brand-lift/' | relative_url }}">Brand Lift</a></li>
+        <li><a href="{{ '/slovar/ad-recall/' | relative_url }}">Ad Recall</a></li>
+        <li><a href="{{ '/slovar/brand-awareness/' | relative_url }}">Brand Awareness</a></li>
+        <li><a href="{{ '/slovar/purchase-intent/' | relative_url }}">Purchase Intent</a></li>
+        <li><a href="{{ '/slovar/kontrolnaya-gruppa/' | relative_url }}">Контрольная группа</a></li>
+        <li><a href="{{ '/slovar/olv/' | relative_url }}">OLV</a></li>
+        <li><a href="{{ '/slovar/ctv/' | relative_url }}">CTV</a></li>
+        <li><a href="{{ '/slovar/search-lift/' | relative_url }}">Search Lift</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="wrap foot-bottom">
+    <p>Другие продукты getads: <a href="https://getads.ru/network/">network</a> · <a href="https://getads.ru/erid/">erid</a> · <a href="https://getads.ru/verify/">verify</a> · <a href="https://getads.ru/sound-control/">sound control</a></p>
+    <p>© {{ site.time | date: "%Y" }} getads</p>
+  </div>
+</footer>
