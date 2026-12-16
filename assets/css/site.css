@@ -260,3 +260,13 @@ a.card:hover{outline:2px solid var(--ink)}
   .factor-ico{grid-row:span 2}
   .factor b{margin:2px 0 4px}
 }
+
+/* Широкий баннер с картинкой на внутренних страницах (поле hero_image) */
+.page-hero{position:relative;color:#fff;background:#151515 70% center/cover no-repeat;margin-bottom:36px}
+.page-hero::before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(15,15,15,.92) 0%,rgba(15,15,15,.7) 45%,rgba(15,15,15,.1) 100%)}
+.page-hero>*{position:relative}
+.page-hero .crumbs,.page-hero .crumbs a{color:#D9D9D4}
+.page-hero .page-head{min-height:clamp(300px,42vh,460px);display:flex;flex-direction:column;justify-content:center;padding-bottom:48px}
+.page-hero .kicker{color:#FFB48A}
+.page-hero .lead-text{color:#EDEDE8;max-width:620px}
+@media (max-width:600px){.page-hero{background-position:78% center}.page-hero::before{background:linear-gradient(90deg,rgba(15,15,15,.9),rgba(15,15,15,.6))}}

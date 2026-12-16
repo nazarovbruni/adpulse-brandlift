@@ -2,6 +2,7 @@
 layout: page
 title: О компании getads
 crumb: О компании
+hero_image: /assets/img/o-kompanii.jpg
 kicker: О компании
 h1: adpulse — продукт getads
 description: getads — российская рекламная технологическая компания с 2015 года, резидент «Сколково». adpulse — платформа Brand Lift исследований getads.
