@@ -39,6 +39,11 @@ faq:
   <div class="ba-row"><p class="ba-old"><small>Раньше</small>Выводы зависят от опыта аналитика</p><span class="ba-arrow" aria-hidden="true">→</span><p class="ba-new"><small>С adpulse</small>Выводы и рекомендации готовятся автоматически, команда getads ответит на вопросы</p></div>
 </div>
 
+<aside class="demo-strip">
+  <div><b>Посмотрите, как выглядит отчёт</b><span>Демо-отчёт Brand Lift в PDF: метрики, гео, частота, выводы и рекомендации.</span></div>
+  <a class="btn" href="#demo" data-demo>Скачать демо-отчёт</a>
+</aside>
+
 ## Что входит в отчёт
 
 - бренд-метрики тестовой и контрольной группы с отметкой значимости;

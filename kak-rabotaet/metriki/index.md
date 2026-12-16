@@ -31,6 +31,11 @@ lead: Под каждой метрикой — пример вопроса из 
   <a class="metric" href="{{ '/slovar/purchase-intent/' | relative_url }}"><small>Purchase Intent</small><b>Намерение покупки</b><span>«Продукцию какого бренда вы купите в следующий раз вероятнее всего?»</span></a>
 </div>
 
+<aside class="demo-strip">
+  <div><b>Посмотрите, как выглядит отчёт</b><span>Демо-отчёт Brand Lift в PDF: метрики, гео, частота, выводы и рекомендации.</span></div>
+  <a class="btn" href="#demo" data-demo>Скачать демо-отчёт</a>
+</aside>
+
 ## Как выбрать метрики под цель
 
 <div class="ba">

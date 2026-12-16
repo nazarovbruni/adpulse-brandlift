@@ -270,3 +270,22 @@ a.card:hover{outline:2px solid var(--ink)}
 .page-hero .kicker{color:#FFB48A}
 .page-hero .lead-text{color:#EDEDE8;max-width:620px}
 @media (max-width:600px){.page-hero{background-position:78% center}.page-hero::before{background:linear-gradient(90deg,rgba(15,15,15,.9),rgba(15,15,15,.6))}}
+
+/* Демо-отчёт: окно и плашка */
+.modal{border:0;border-radius:24px;padding:0;width:min(520px,calc(100% - 24px));max-height:calc(100vh - 24px);box-shadow:0 30px 80px rgba(0,0,0,.35)}
+.modal::backdrop{background:rgba(17,17,17,.6)}
+.modal .form{position:relative;padding:30px 28px 26px}
+.modal h2{font-size:28px;padding-right:40px}
+.modal-x{position:absolute;top:12px;right:12px;width:44px;height:44px;border:0;border-radius:12px;background:var(--soft);font-size:28px;line-height:1;cursor:pointer}
+.modal [data-step]{display:flex;flex-direction:column;gap:14px}
+.modal [data-step][hidden]{display:none}
+.modal p{margin:0}
+.form-error{color:#A12B00;font-weight:600}
+.btns{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+.btn.ghost.light{color:#fff;border-color:#fff}
+.btn.ghost.light:hover{background:#fff;color:var(--ink)}
+.btn:disabled{opacity:.6;cursor:wait}
+.demo-strip{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px 24px;background:var(--peach);border-radius:20px;padding:22px 26px;margin:10px 0 30px;max-width:1000px}
+.wrap.prose>.demo-strip{max-width:1000px}
+.demo-strip b{display:block;font-size:20px;margin-bottom:2px}
+.demo-strip span{color:var(--muted);font-size:16px}

@@ -25,6 +25,11 @@ faq:
   <li>Разбор результатов с командой getads</li>
 </ul>
 
+<aside class="demo-strip">
+  <div><b>Посмотрите, как выглядит отчёт</b><span>Демо-отчёт Brand Lift в PDF: метрики, гео, частота, выводы и рекомендации.</span></div>
+  <a class="btn" href="#demo" data-demo>Скачать демо-отчёт</a>
+</aside>
+
 ## От чего зависит цена
 
 <div class="factors">

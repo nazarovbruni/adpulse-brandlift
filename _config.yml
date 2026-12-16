@@ -22,6 +22,13 @@ company:
   policy: https://getads.ru/files/personal_data_processing_policy.pdf
   site: https://getads.ru
 
+# Демо-отчёт: форма просит почту, письмо со ссылкой отправляет Google Apps Script.
+# demo_endpoint — адрес веб-приложения Apps Script (см. tools/demo-otchet-apps-script.gs).
+# Пока он пустой, после ввода почты ссылка на скачивание показывается сразу.
+demo:
+  endpoint: ""
+  file_url: "https://drive.google.com/uc?export=download&id=1QS2Tju7BES3O0Mqai6hIz9FGQXGLSbz0"
+
 markdown: kramdown
 kramdown:
   input: GFM

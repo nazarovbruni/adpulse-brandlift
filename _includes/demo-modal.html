@@ -1,0 +1,24 @@
+<dialog id="demo" class="modal" aria-labelledby="demo-title">
+  <form class="form" data-demo-form data-endpoint="{{ site.demo.endpoint }}" data-file="{{ site.demo.file_url }}">
+    <button type="button" class="modal-x" data-close aria-label="Закрыть">×</button>
+    <div data-step="ask">
+      <h2 id="demo-title">Демо-отчёт Brand Lift</h2>
+      <p>Оставьте рабочую почту — пришлём ссылку на PDF-отчёт: метрики, гео, частота показов, выводы и рекомендации.</p>
+      <label>Рабочая почта<input type="email" name="email" required autocomplete="email" placeholder="name@company.ru"></label>
+      <label>Компания (необязательно)<input name="company" autocomplete="organization"></label>
+      <label class="check"><input type="checkbox" name="consent" required> Согласен на <a href="{{ site.company.policy }}" target="_blank" rel="noopener">обработку персональных данных</a></label>
+      <button class="btn" type="submit">Получить демо-отчёт</button>
+      <p class="form-error" hidden>Не получилось отправить. Попробуйте ещё раз или напишите на <a href="mailto:{{ site.company.email }}">{{ site.company.email }}</a>.</p>
+    </div>
+    <div data-step="sent" hidden>
+      <h2>Ссылка отправлена</h2>
+      <p>Проверьте почту <b data-email></b> — письмо придёт в течение пары минут. Если его нет, загляните в «Спам».</p>
+      <button type="button" class="btn" data-close>Готово</button>
+    </div>
+    <div data-step="direct" hidden>
+      <h2>Спасибо!</h2>
+      <p>Демо-отчёт готов к скачиванию.</p>
+      <a class="btn" data-file-link href="{{ site.demo.file_url }}" target="_blank" rel="noopener">Скачать PDF</a>
+    </div>
+  </form>
+</dialog>

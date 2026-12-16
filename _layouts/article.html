@@ -40,7 +40,7 @@ layout: default
   <aside class="cta-box">
     <h2>{{ page.cta_title | default: "Измерьте свою кампанию" }}</h2>
     <p>{{ page.cta_text | default: "Покажем, как видеореклама меняет знание и отношение к бренду — по всему флайту, у любых селлеров." }}</p>
-    <a class="btn" href="#zayavka">Обсудить проект</a>
+    <p class="btns"><a class="btn" href="#zayavka">Обсудить проект</a> <a class="btn ghost light" href="#demo" data-demo>Скачать демо-отчёт</a></p>
   </aside>
   {%- assign others = site.pages | where: "layout", "article" | where: "category", page.category %}
   <section class="related">
