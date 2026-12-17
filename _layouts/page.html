@@ -2,12 +2,13 @@
 layout: default
 ---
 {%- if page.hero_image %}
-<section class="page-hero" style="background-image:url('{{ page.hero_image | relative_url }}'){% if page.hero_position %};background-position:{{ page.hero_position }}{% endif %}">
+<section class="page-hero{% if page.hero_full %} full{% endif %}" style="background-image:url('{{ page.hero_image | relative_url }}'){% if page.hero_position %};background-position:{{ page.hero_position }}{% endif %}">
   {% include breadcrumbs.html %}
   <header class="page-head wrap">
     {% if page.kicker %}<p class="kicker">{{ page.kicker }}</p>{% endif %}
     <h1>{{ page.h1 | default: page.title }}</h1>
     {% if page.lead %}<p class="lead-text">{{ page.lead }}</p>{% endif %}
+    {% if page.hero_demo %}<p class="btns"><a class="btn" href="#demo" data-demo>Скачать демо-отчёт</a></p>{% endif %}
   </header>
 </section>
 {%- else %}

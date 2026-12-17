@@ -332,3 +332,22 @@ a.card:hover{outline:2px solid var(--ink)}
 .stat-num small{font-size:.38em;font-weight:700;color:var(--orange-dark);letter-spacing:0}
 .stat-txt{margin:0;color:var(--muted);font-size:16px;line-height:1.45}
 @media (max-width:600px){.stats{grid-template-columns:1fr 1fr;gap:12px}.stat{padding:16px}.stat-num{font-size:34px}.stat-txt{font-size:14px}.stats-pulse{display:none}.stat-ico{width:40px;height:40px}}
+
+/* Баннер во весь экран (hero_full: true) */
+.page-hero.full{min-height:calc(100vh - 77px);min-height:calc(100svh - 77px);display:flex;flex-direction:column;margin-bottom:48px}
+.page-hero.full .page-head{flex:1;min-height:0;justify-content:center}
+.page-hero.full h1{font-size:clamp(36px,5vw,64px)}
+
+/* Заявка: пульс под формой, толще */
+.lead-in{position:relative;z-index:1}
+.lead-pulse{z-index:0;height:130px}
+.lead-pulse path{stroke-width:5;filter:drop-shadow(0 0 8px rgba(255,89,0,.9))}
+.lead-pulse{opacity:.8}
+
+/* Подвал белый — тёмная заявка выделяется */
+.foot{background:#fff;color:var(--muted);border-top:1px solid var(--line)}
+.foot a{color:var(--ink)}
+.foot a:hover{color:var(--orange-dark)}
+.foot h3{color:var(--ink)}
+.foot-bottom{border-top-color:var(--line)}
+.page-hero.full>.wrap{width:100%}
