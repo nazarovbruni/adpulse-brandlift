@@ -3,6 +3,8 @@ layout: page
 section: kak-rabotaet
 title: Методология Brand Lift в adpulse
 crumb: Методология
+hero_image: /assets/img/metodologiya.jpg
+hero_position: 85% center
 kicker: Как это работает
 h1: "Методология: как adpulse измеряет эффект рекламы"
 description: Тестовая и контрольная группа, расчёт выборки, уровень доверия, взвешивание по Росстату и проверка анкет — как устроено Brand Lift исследование в adpulse.
