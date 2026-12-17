@@ -381,3 +381,13 @@ a.card:hover{outline:2px solid var(--ink)}
 .lead{padding-top:150px}
 .lead-pulse{top:24px;height:100px}
 @media (max-width:600px){.lead{padding-top:140px}.lead .kicker{margin-top:0}.lead-pulse{top:20px;height:90px}}
+/* Страница 404: пульс затухает в прямую линию */
+.e404{position:relative;overflow:hidden;padding:56px 0 72px;background:radial-gradient(ellipse at 20% 0%,rgba(255,89,0,.10),transparent 60%)}
+.e404-code{margin:0;font-size:clamp(110px,22vw,240px);font-weight:900;line-height:.9;letter-spacing:-.04em;color:var(--dark)}
+.e404-pulse{display:block;width:100%;height:clamp(90px,12vw,160px);margin:6px 0 26px}
+.e404-line{fill:none;stroke:var(--orange);stroke-width:4;stroke-linejoin:round;stroke-linecap:round;vector-effect:non-scaling-stroke;filter:drop-shadow(0 0 6px rgba(255,89,0,.55));stroke-dasharray:2600;stroke-dashoffset:2600;animation:e404draw 3.2s ease-out .2s forwards}
+@keyframes e404draw{to{stroke-dashoffset:0}}
+@media (prefers-reduced-motion:reduce){.e404-line{animation:none;stroke-dashoffset:0}}
+.e404 h1{font-size:clamp(32px,4.4vw,52px);margin:0 0 12px}
+.e404-lead{max-width:640px;font-size:20px;color:#444;margin:0 0 26px}
+.e404-cards{margin-top:34px}
