@@ -3,6 +3,10 @@ layout: page
 section: kak-rabotaet
 title: Метрики Brand Lift
 crumb: Метрики
+hero_image: /assets/img/metriki.jpg
+hero_position: 80% center
+hero_full: true
+hero_demo: true
 kicker: Как это работает
 h1: Какие показатели можно измерить с помощью adpulse
 description: Ad Recall, Brand Awareness, Brand Recognition, Consideration, Favorability, Purchase Intent — бренд-метрики adpulse по воронке с примерами вопросов анкеты.
