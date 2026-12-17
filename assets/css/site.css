@@ -291,3 +291,23 @@ a.card:hover{outline:2px solid var(--ink)}
 .demo-strip span{color:var(--muted);font-size:16px}
 .page-hero .page-head>*{max-width:600px}
 .page-hero h1{font-size:clamp(32px,4vw,50px)}
+
+/* Блок заявки: тёмный, с пульсом и шагами */
+.lead{position:relative;overflow:hidden;background:radial-gradient(ellipse at 85% 20%,rgba(255,89,0,.22),transparent 55%),var(--dark);color:#fff;padding:64px 0}
+.lead-pulse{position:absolute;left:0;right:0;top:18px;width:100%;height:110px;opacity:.55}
+.lead-pulse path{fill:none;stroke:var(--orange);stroke-width:3;stroke-linejoin:round;stroke-linecap:round;vector-effect:non-scaling-stroke;filter:drop-shadow(0 0 6px rgba(255,89,0,.8))}
+.lead .kicker{color:#FFB48A;margin-top:40px}
+.lead h2{color:#fff}
+.lead p{color:#E6E6E3}
+.lead a{color:#FFB48A}
+.lead-steps{list-style:none;counter-reset:ls;padding:0;margin:24px 0;display:grid;gap:14px}
+.lead-steps li{counter-increment:ls;position:relative;padding-left:56px;color:#D9D9D4;font-size:16px;line-height:1.45}
+.lead-steps li::before{content:counter(ls);position:absolute;left:0;top:2px;width:38px;height:38px;border-radius:50%;background:var(--orange);color:#111;font-weight:800;display:flex;align-items:center;justify-content:center}
+.lead-steps b{display:block;color:#fff;font-size:18px}
+.lead .contacts{font-size:16px}
+.lead .form{color:var(--ink);box-shadow:0 20px 60px rgba(0,0,0,.35);align-self:start}
+.lead .form a{color:var(--orange-dark)}
+.lead .form p{color:var(--muted)}
+@media (max-width:600px){.lead{padding:48px 0}.lead .kicker{margin-top:56px}}
+.form .check{display:block;font-weight:400;line-height:1.5}
+.form .check input{vertical-align:-4px;margin-right:8px}

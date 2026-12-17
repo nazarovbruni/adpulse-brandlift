@@ -1,14 +1,16 @@
 <section class="lead" id="zayavka">
+  <svg class="lead-pulse" viewBox="0 0 1200 120" preserveAspectRatio="none" aria-hidden="true"><path d="M0 70 H430 L470 70 L500 20 L540 110 L575 45 L600 70 H1200"/></svg>
   <div class="wrap lead-in">
     <div>
       <p class="kicker">Реклама работает? Давайте проверим</p>
       <h2>Проверим пульс вашего бренда</h2>
-      <p>Расскажите о кампании в двух словах — где идёт реклама и что важно бренду. Ответим в рабочее время и покажем, как кампания отзывается у аудитории.</p>
-      <ul class="contacts">
-        <li>Телефон: <a href="tel:{{ site.company.phone_link }}">{{ site.company.phone }}</a></li>
-        <li>Почта: <a href="mailto:{{ site.company.email }}">{{ site.company.email }}</a></li>
-        <li>Telegram: <a href="{{ site.company.telegram }}">@getads_direct</a></li>
-      </ul>
+      <p>Расскажите о кампании в двух словах — где идёт реклама и что важно бренду. Покажем, как кампания отзывается у аудитории.</p>
+      <ol class="lead-steps">
+        <li><b>Ответим в течение рабочего дня</b>Уточним задачу, площадки и сроки кампании.</li>
+        <li><b>Предложим дизайн исследования</b>Метрики, конкурентов в анкете и нужную выборку.</li>
+        <li><b>Запустим вместе с кампанией</b>Пиксель с первого показа, отчёт через 10 секунд после сбора анкет.</li>
+      </ol>
+      <p class="contacts">Или сразу: <a href="tel:{{ site.company.phone_link }}">{{ site.company.phone }}</a> · <a href="mailto:{{ site.company.email }}">{{ site.company.email }}</a> · <a href="{{ site.company.telegram }}">Telegram</a></p>
     </div>
     <form class="form" data-lead>
       <label>Имя<input name="name" required autocomplete="name"></label>
@@ -17,9 +19,9 @@
         <label class="radio"><input type="radio" name="who" value="Медиа или агентство" checked> Медиа или агентство</label>
         <label class="radio"><input type="radio" name="who" value="Рекламодатель"> Рекламодатель</label>
       </fieldset>
-      <label>Задача (необязательно)<textarea name="task" rows="3"></textarea></label>
+      <label>О кампании (необязательно)<textarea name="task" rows="3" placeholder="Например: OLV и Smart TV, 5 селлеров, март–апрель"></textarea></label>
       <label class="check"><input type="checkbox" required> Согласен на <a href="{{ site.company.policy }}">обработку персональных данных</a></label>
-      <button class="btn" type="submit">Отправить</button>
+      <button class="btn" type="submit">Обсудить проект</button>
       <p class="form-note" hidden>Откроется письмо на {{ site.company.email }} с вашими данными — нажмите «Отправить» в почте. Или напишите нам в <a href="{{ site.company.telegram }}">Telegram</a>.</p>
     </form>
   </div>

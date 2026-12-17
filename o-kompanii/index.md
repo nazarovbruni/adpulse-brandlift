@@ -30,12 +30,3 @@ lead: getads создаёт рекламные технологии с 2015 го
   <a class="card" href="https://getads.ru/verify/"><span class="kicker">getads</span><b>verify</b><span>Криптографическая верификация CTV</span></a>
   <a class="card" href="https://getads.ru/sound-control/"><span class="kicker">getads</span><b>sound control</b><span>Регулировка громкости рекламы</span></a>
 </div>
-
-## Реквизиты и контакты
-
-{{ site.company.name }}, ИНН {{ site.company.inn }}<br>
-{{ site.company.address }}
-
-Телефон: [{{ site.company.phone }}](tel:{{ site.company.phone_link }})<br>
-Почта: [{{ site.company.email }}](mailto:{{ site.company.email }})<br>
-Сайт: [getads.ru]({{ site.company.site }})
