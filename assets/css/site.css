@@ -353,3 +353,4 @@ a.card:hover{outline:2px solid var(--ink)}
 .page-hero.full>.wrap{width:100%}
 .page-hero.full::before{background:linear-gradient(90deg,rgba(15,15,15,.88) 0%,rgba(15,15,15,.6) 32%,rgba(15,15,15,.08) 52%,rgba(15,15,15,0) 100%)}
 @media (max-width:600px){.page-hero.full::before{background:linear-gradient(90deg,rgba(15,15,15,.9),rgba(15,15,15,.6))}}
+@media (min-width:1000px){.steps:has(>li:nth-child(5):last-child){grid-template-columns:repeat(5,1fr)}}

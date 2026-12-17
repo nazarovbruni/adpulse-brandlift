@@ -4,6 +4,7 @@
     - { title: Для медиа и агентств, url: /resheniya/media/, note: "Brand Lift как ваша услуга, white label" }
     - { title: Для рекламодателей, url: /resheniya/reklamodatelyam/, note: "Сквозной замер всего видеофлайта" }
     - { title: Brand Lift для Smart TV, url: /resheniya/smart-tv/, note: "Замер рекламы на телевизорах" }
+    - { title: Для DSP, url: /resheniya/dsp/, note: "Brand Lift в вашей платформе" }
 - title: Как это работает
   items:
     - { title: Методология, url: /kak-rabotaet/metodologiya/, note: "Группы, выборка, значимость" }
