@@ -3,6 +3,8 @@ layout: page
 section: resheniya
 title: Brand Lift для Smart TV и CTV
 crumb: Brand Lift для Smart TV
+hero_image: /assets/img/smart-tv.jpg
+hero_position: 85% center
 kicker: Smart TV и CTV
 h1: Brand Lift для рекламы на Smart TV
 description: Как измерить эффект рекламы на Smart TV и CTV — запоминаемость, знание бренда и намерение купить. Опрос в Smart TV-приложении, сравнение тестовой и контрольной группы.
