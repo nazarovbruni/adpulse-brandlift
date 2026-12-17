@@ -351,3 +351,5 @@ a.card:hover{outline:2px solid var(--ink)}
 .foot h3{color:var(--ink)}
 .foot-bottom{border-top-color:var(--line)}
 .page-hero.full>.wrap{width:100%}
+.page-hero.full::before{background:linear-gradient(90deg,rgba(15,15,15,.88) 0%,rgba(15,15,15,.6) 32%,rgba(15,15,15,.08) 52%,rgba(15,15,15,0) 100%)}
+@media (max-width:600px){.page-hero.full::before{background:linear-gradient(90deg,rgba(15,15,15,.9),rgba(15,15,15,.6))}}
