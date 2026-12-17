@@ -36,18 +36,15 @@ im = bg
 def F(size, w):
     f = ImageFont.truetype(font, size); f.set_variation_by_axes([w]); return f
 ft, fs = F(31, 700), F(20, 500)
-tiles = [(671,562,'Бриф','цели и конкуренты'),
-         (842,547,'Пиксель','ставим на ролики'),
-         (1028,524,'Анкета','до 3 бренд-метрик'),
-         (1240,499,'Сбор ответов','счётчик онлайн'),
-         (1487,468,'Отчёт','через 10 секунд')]
+import json
+tiles = json.loads(sys.argv[5]) if len(sys.argv) > 5 else [(671,562,'Бриф',''),(842,547,'Пиксель',''),(1028,524,'Анкета',''),(1240,499,'Сбор ответов',''),(1487,468,'Отчёт','')]
 shadow = Image.new('L', im.size, 0); sd = ImageDraw.Draw(shadow)
 txt = Image.new('RGBA', im.size, (0,0,0,0)); td = ImageDraw.Draw(txt)
 for x, y, t, s in tiles:
     cx, top = ox + x * k * S, oy + y * k * S + 16
-    for text, f, col, dy in ((t, ft, (255,255,255,255), 0),):
-        w = td.textlength(text, font=f); pos = (cx - w/2, top + dy)
-        sd.text(pos, text, font=f, fill=200); td.text(pos, text, font=f, fill=col)
+    for i, text in enumerate(t.split('|')):
+        w = td.textlength(text, font=ft); pos = (cx - w/2, top + i * 37)
+        sd.text(pos, text, font=ft, fill=200); td.text(pos, text, font=ft, fill=(255,255,255,255))
 shadow = shadow.filter(ImageFilter.GaussianBlur(7))
 im = Image.composite(Image.new('RGB', im.size, (8,8,8)), im, shadow)
 im.paste(txt, (0,0), txt)

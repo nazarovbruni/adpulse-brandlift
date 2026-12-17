@@ -3,6 +3,10 @@ layout: page
 section: resheniya
 title: Brand Lift для DSP — замер бренд-метрик в вашей платформе
 crumb: Для DSP
+hero_image: /assets/img/dsp.jpg
+hero_position: 100% center
+hero_full: true
+hero_demo: true
 kicker: Для DSP и программатик-платформ
 h1: Brand Lift для любой DSP
 description: Добавьте Brand Lift к закупке в вашей DSP. Низкий порог входа, одна методология на всех площадках, отчёт за 10 секунд после сбора анкет. Партнёрство с getads без разработки на старте.
