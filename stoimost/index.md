@@ -2,6 +2,8 @@
 layout: page
 title: Стоимость Brand Lift исследования
 crumb: Стоимость
+hero_image: /assets/img/stoimost.jpg
+hero_position: 80% center
 kicker: Стоимость
 h1: Сколько стоит Brand Lift в adpulse
 description: От чего зависит стоимость Brand Lift исследования, что входит в цену и почему отчёт без ручной аналитики обходится дешевле классического исследования.
