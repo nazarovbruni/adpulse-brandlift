@@ -375,3 +375,5 @@ a.card:hover{outline:2px solid var(--ink)}
 }
 /* Меню на iPhone: не уходит под строку состояния, над ним белая подложка */
 .top{top:env(safe-area-inset-top,0px);background:#fff;box-shadow:0 -120px 0 0 #fff;-webkit-transform:translateZ(0)}
+/* Кнопки в группе на телефоне — одной ширины */
+@media (max-width:600px){.btns{flex-direction:column;align-items:stretch}.btns>.btn{width:100%;justify-content:center;text-align:center;box-sizing:border-box}}
