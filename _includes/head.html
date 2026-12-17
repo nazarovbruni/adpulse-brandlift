@@ -1,7 +1,7 @@
 {%- if page.url == "/" -%}{%- assign seo_title = page.seo_title | default: page.title -%}{%- else -%}{%- capture seo_title -%}{{ page.seo_title | default: page.title }} — adpulse Brand Lift{%- endcapture -%}{%- endif -%}
 {%- assign seo_desc = page.description | default: site.description -%}
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>{{ seo_title }}</title>
 <meta name="description" content="{{ seo_desc | strip_html | strip_newlines | xml_escape }}">
 {%- if site.noindex or page.noindex %}
@@ -15,7 +15,7 @@
 <meta property="og:locale" content="ru_RU">
 <meta property="og:site_name" content="adpulse Brand Lift">
 <meta property="og:image" content="{{ '/assets/img/hero.jpg' | absolute_url }}">
-<meta name="theme-color" content="#FF5900">
+<meta name="theme-color" content="#ffffff">
 <link rel="icon" href="{{ '/assets/img/favicon.svg' | relative_url }}" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
