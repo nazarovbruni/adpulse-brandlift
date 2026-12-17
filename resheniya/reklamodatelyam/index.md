@@ -3,6 +3,8 @@ layout: page
 section: resheniya
 title: Сквозной Brand Lift для рекламодателей
 crumb: Для рекламодателей
+hero_image: /assets/img/reklamodatelyam.jpg
+hero_position: 85% center
 kicker: Для рекламодателей
 h1: Сквозной замер всего видеофлайта под ключ
 description: Реклама идёт у разных селлеров, а Brand Lift — один. adpulse получает сегмент видевших ролик от AdRiver, Weborama или TargetADS и меряет весь флайт по одной методологии.
