@@ -377,3 +377,7 @@ a.card:hover{outline:2px solid var(--ink)}
 .top{top:env(safe-area-inset-top,0px);background:#fff;box-shadow:0 -120px 0 0 #fff;-webkit-transform:translateZ(0)}
 /* Кнопки в группе на телефоне — одной ширины */
 @media (max-width:600px){.btns{flex-direction:column;align-items:stretch}.btns>.btn{width:100%;justify-content:center;text-align:center;box-sizing:border-box}}
+/* Блок заявки: линия пульса отдельно сверху, текст начинается ниже неё */
+.lead{padding-top:150px}
+.lead-pulse{top:24px;height:100px}
+@media (max-width:600px){.lead{padding-top:140px}.lead .kicker{margin-top:0}.lead-pulse{top:20px;height:90px}}
