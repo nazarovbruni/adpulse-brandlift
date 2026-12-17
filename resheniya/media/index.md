@@ -3,6 +3,8 @@ layout: page
 section: resheniya
 title: Brand Lift для медиа, селлеров и агентств
 crumb: Для медиа и агентств
+hero_image: /assets/img/media.jpg
+hero_position: 80% center
 kicker: Для медиа и агентств
 h1: Brand Lift как ваша услуга для рекламодателей
 description: Личный кабинет adpulse под вашим брендом — продавайте Brand Lift исследования рекламодателям как свою услугу или давайте бонусом к крупным размещениям.

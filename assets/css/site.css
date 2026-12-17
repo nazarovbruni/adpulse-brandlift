@@ -289,3 +289,5 @@ a.card:hover{outline:2px solid var(--ink)}
 .wrap.prose>.demo-strip{max-width:1000px}
 .demo-strip b{display:block;font-size:20px;margin-bottom:2px}
 .demo-strip span{color:var(--muted);font-size:16px}
+.page-hero .page-head>*{max-width:600px}
+.page-hero h1{font-size:clamp(32px,4vw,50px)}
