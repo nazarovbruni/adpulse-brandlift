@@ -71,6 +71,10 @@ adpulse закрывает этот разрыв: исследование по�
   <div class="ba-row"><p class="ba-old"><small>Без замера</small>Бренд-бюджет уходит на площадки со встроенным замером</p><span class="ba-arrow" aria-hidden="true">→</span><p class="ba-new"><small>С adpulse</small>Бренд-бюджет остаётся в вашей платформе, а вы получаете долю с каждого исследования</p></div>
 </div>
 
+## Посчитайте порог для кампании
+
+{% include calculator.html %}
+
 <aside class="demo-strip">
   <div><b>Посмотрите, что получит ваш клиент</b><span>Демо-отчёт Brand Lift в PDF: метрики, гео, частота, выводы и рекомендации.</span></div>
   <a class="btn" href="#demo" data-demo>Скачать демо-отчёт</a>

@@ -1,0 +1,53 @@
+<div class="calc" data-calc>
+  <form class="calc-in" onsubmit="return false">
+    <fieldset class="calc-seg">
+      <legend>Какой замер</legend>
+      <label><input type="radio" name="mode" value="place" checked> <span><b>В рамках размещения</b><small>одна площадка или подрядчик</small></span></label>
+      <label><input type="radio" name="mode" value="cross"> <span><b>Сквозной</b><small>вся кампания у нескольких подрядчиков</small></span></label>
+    </fieldset>
+
+    <fieldset class="calc-seg">
+      <legend>Что вы знаете о кампании</legend>
+      <label><input type="radio" name="src" value="reach" checked> <span><b>Охват</b></span></label>
+      <label><input type="radio" name="src" value="budget"> <span><b>Бюджет</b></span></label>
+    </fieldset>
+
+    <div class="calc-row" data-show="reach">
+      <label>Охват кампании, млн человек<input type="number" name="reach" min="0.1" step="0.1" value="2" inputmode="decimal"></label>
+    </div>
+    <div class="calc-row three" data-show="budget" hidden>
+      <label>Бюджет, ₽<input type="number" name="budget" min="0" step="100000" value="3000000" inputmode="numeric"></label>
+      <label>CPM, ₽<input type="number" name="cpm" min="1" step="10" value="350" inputmode="numeric"></label>
+      <label>Частота<input type="number" name="freq" min="1" step="0.5" value="3" inputmode="decimal"></label>
+    </div>
+    <div class="calc-row" data-show="cross" hidden>
+      <label>Доля охвата в in-stream, %<input type="number" name="instream" min="0" max="100" step="5" value="60" inputmode="numeric"></label>
+    </div>
+
+    <div class="calc-row three">
+      <label>Знание бренда сейчас, %<input type="number" name="base" min="1" max="90" step="1" value="20" inputmode="numeric"></label>
+      <label>Анкет на группу, норма 1 200
+        <select name="n"><option value="800">800</option><option value="1200" selected>1 200</option><option value="2500">2 500</option><option value="5000">5 000</option></select>
+      </label>
+      <label>Уровень доверия
+        <select name="conf"><option value="80">80%</option><option value="90" selected>90%</option><option value="95">95%</option><option value="99">99%</option></select>
+      </label>
+    </div>
+  </form>
+
+  <div class="calc-out" aria-live="polite">
+    <svg class="calc-pulse" viewBox="0 0 400 60" preserveAspectRatio="none" aria-hidden="true"><path d="M0 34 H150 L162 34 L172 10 L186 54 L196 22 L204 34 H400"/></svg>
+    <p class="calc-label">Минимальный заметный прирост</p>
+    <p class="calc-big"><span data-out="mde">—</span><small> п.п.</small></p>
+    <p class="calc-note" data-out="mdeText"></p>
+    <ul class="calc-list">
+      <li><span>Охват кампании</span><b data-out="reach">—</b></li>
+      <li><span>Нужен охват для выборки</span><b data-out="need">—</b></li>
+      <li><span>Порог замера</span><b data-out="gate">—</b></li>
+      <li><span>Сроки</span><b data-out="time">—</b></li>
+    </ul>
+    <p class="calc-verdict" data-out="verdict"></p>
+    <p class="btns"><a class="btn" href="#zayavka">Обсудить замер</a> <a class="btn ghost light" href="#demo" data-demo>Скачать демо-отчёт</a></p>
+    <p class="calc-foot">Оценка для планирования. Расчёт: сравнение двух долей, мощность 80%. Доля охвата, которая отвечает на анкету, зависит от площадок — точную цифру дадим под вашу кампанию.</p>
+  </div>
+</div>

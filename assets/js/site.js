@@ -84,3 +84,45 @@
   }
 })();
 
+
+/* Калькулятор Brand Lift: порог, выборка, минимальный заметный прирост */
+(function () {
+  var Z = { 80: 1.2816, 90: 1.6449, 95: 1.96, 99: 2.5758 }, ZP = 0.8416;
+  var CONV = { place: 0.0008, cross: 0.00025 };       // доля охвата, которая заполняет анкету (оценка)
+  var GATE = { place: 1.5, cross: 8 };                 // порог охвата, млн
+  function fmt(x, d) { return Number(x).toLocaleString('ru-RU', { maximumFractionDigits: d == null ? 1 : d }); }
+  document.querySelectorAll('[data-calc]').forEach(function (box) {
+    var f = box.querySelector('form'), out = function (k) { return box.querySelector('[data-out="' + k + '"]'); };
+    function val(n) { var el = f.elements[n]; return el ? parseFloat(String(el.value).replace(',', '.')) || 0 : 0; }
+    function radio(n) { var r = f.querySelector('input[name="' + n + '"]:checked'); return r ? r.value : ''; }
+    function run() {
+      var mode = radio('mode'), src = radio('src');
+      box.querySelectorAll('[data-show]').forEach(function (el) {
+        var k = el.getAttribute('data-show');
+        el.hidden = !(k === src || k === mode || (k === 'reach' && src === 'reach'));
+        if (k === 'reach') el.hidden = src !== 'reach';
+        if (k === 'budget') el.hidden = src !== 'budget';
+        if (k === 'cross') el.hidden = mode !== 'cross';
+      });
+      var reach = src === 'reach' ? val('reach') : (val('cpm') > 0 && val('freq') > 0 ? val('budget') / val('cpm') * 1000 / val('freq') / 1e6 : 0);
+      var n = val('n') || 1200, p = Math.min(Math.max(val('base'), 1), 90) / 100, conf = val('conf') || 90;
+      var expected = reach * 1e6 * CONV[mode], nEff = Math.max(100, Math.min(n, expected));
+      var mde = (Z[conf] + ZP) * Math.sqrt(2 * p * (1 - p) / nEff) * 100;
+      var need = n / CONV[mode] / 1e6;
+      var gateOk = reach >= GATE[mode] && (mode !== 'cross' || (reach > GATE.cross && val('instream') >= 60));
+      out('mde').textContent = fmt(mde, 1);
+      out('mdeText').textContent = 'Если реклама поднимет показатель на ' + fmt(mde, 1) + ' п.п. и больше, исследование уверенно это покажет.' + (expected < n ? ' Расчёт — по ' + fmt(Math.round(nEff), 0) + ' анкетам, на которые хватит охвата.' : '');
+      out('reach').textContent = reach > 0 ? fmt(reach, 2) + ' млн' : '—';
+      out('need').textContent = 'от ' + fmt(Math.max(need, GATE[mode]), 1) + ' млн';
+      out('gate').textContent = mode === 'place'
+        ? (gateOk ? '✓ охват от 1,5 млн' : '✗ нужно от 1,5 млн')
+        : (gateOk ? '✓ больше 8 млн, in-stream от 60%' : '✗ нужно больше 8 млн и от 60% in-stream');
+      out('time').textContent = mode === 'place' ? 'сбор 3–4 недели' : '≈ месяц после кампании';
+      var v = out('verdict');
+      if (gateOk && expected >= n) { v.textContent = mode === 'place' ? 'Кампания подходит для замера. Отчёт — через 10 секунд после набора выборки.' : 'Кампания подходит для сквозного замера. Опрос — после кампании, отчёт примерно через месяц.'; v.className = 'calc-verdict ok'; }
+      else if (!gateOk) { v.textContent = 'Охвата пока мало для этого типа замера. Увеличьте охват или выберите замер в рамках размещения — подскажем вариант.'; v.className = 'calc-verdict warn'; }
+      else { v.textContent = 'Охвата хватит примерно на ' + fmt(Math.round(expected), 0) + ' анкет в тестовой группе. Для ' + fmt(n, 0) + ' нужен охват от ' + fmt(need, 1) + ' млн или выборка поменьше.'; v.className = 'calc-verdict warn'; }
+    }
+    f.addEventListener('input', run); f.addEventListener('change', run); run();
+  });
+})();

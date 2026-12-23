@@ -10,6 +10,7 @@
     - { title: Методология, url: /kak-rabotaet/metodologiya/, note: "Группы, выборка, значимость" }
     - { title: Метрики, url: /kak-rabotaet/metriki/, note: "Что можно измерить" }
     - { title: Пример отчёта, url: /kak-rabotaet/primer-otcheta/, note: "Что получает клиент" }
+    - { title: Калькулятор, url: /kak-rabotaet/kalkulyator/, note: "Подходит ли кампания для замера" }
     - { title: С чего начать, url: /s-chego-nachat/, note: "5 шагов до отчёта" }
 - title: Стоимость
   url: /stoimost/
